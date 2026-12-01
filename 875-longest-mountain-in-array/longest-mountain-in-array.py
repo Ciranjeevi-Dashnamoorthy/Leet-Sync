@@ -23,11 +23,6 @@ class Solution:
                 j+=1
             i=j
 
-                
-                
-            
-            print(i,j)
-
         return ans
                
 
