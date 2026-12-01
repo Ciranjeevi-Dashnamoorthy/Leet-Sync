@@ -16,8 +16,7 @@ class Solution:
             while j<n-1 and nums[j]>nums[j+1]:
                 j+=1
                 dec=True
-                
-            print(inc,dec,i,j)
+            
             if inc and dec:
                 ans=max(ans,j-i+1)
             while j<n-1 and nums[j]==nums[j+1]:
