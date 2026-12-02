@@ -23,6 +23,7 @@ class Solution:
             if i not in vis:
                 dfs(i,ct)
                 ct+=1
+                
         new=[""]*n
         for buc in bucket:
             chars=[]
