@@ -1,6 +1,20 @@
 class Solution:
     def sortItems(self, n: int, m: int, group: list[int], beforeItems: list[list[int]]) -> list[int]:
 
+        """
+        id the non - group elemnts for easy use 
+
+        two constraints :
+
+        item order matters --> build garph and toposort
+        group matters --> build and toposort 
+
+        if cycyle exists in anyone of them --> return []
+        else
+        based on the ordering of both arrange them 
+
+        """
+
         from collections import deque
 
         def topo(adj,indegree):
