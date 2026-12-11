@@ -16,8 +16,7 @@ class Solution:
         
         if pref[-1]!=float("inf"):
             return True
-        print(pref)
-        print(suff)
+       
         j=n-1
         for i in range(m-1,-1,-1):
             while j>=0 and s[i]!=t[j]:
