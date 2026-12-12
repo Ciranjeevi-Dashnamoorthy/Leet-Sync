@@ -5,9 +5,7 @@ class Solution:
         for i in range(n):
             nums[i]=abs(nums[i])
         nums.sort()
-        ans=1
-        for i in range(n-1,n-3,-1):
-            ans*=nums[i]
+        ans=nums[-1]*nums[-2]
         ans*=10**5
         return ans
         
