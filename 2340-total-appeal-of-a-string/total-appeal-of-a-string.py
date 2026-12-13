@@ -14,7 +14,7 @@ class Solution:
         for ch in d:
             d[ch].append(n)
             arr=d[ch]
-            m=len(arr)
+         
             for i in range(1,len(arr)-1):
                 left=arr[i-1]
                 curr=arr[i]
