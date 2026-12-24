@@ -2,7 +2,7 @@ class Solution:
     def bulbSwitch(self, n: int) -> int:
         
         """
-        brute way is to find the sivisores of 1 to n
+        brute way is to find the divisors of 1 to n
 
         if i th divisor count is --> odd - bulb off
                                      even - bulb on 
